@@ -51,10 +51,21 @@ function renderChart(data) {
     ),
   }));
 
+  // on a phone the legend wraps onto several rows, so make the chart taller
+  const isPhone = window.matchMedia("(max-width: 767px)").matches;
+
   new Chart(canvas, {
     type: "line",
     data: { labels, datasets },
     options: {
+      aspectRatio: isPhone ? 1 : 2,
+      plugins: {
+        legend: {
+          // smaller colour boxes fit more names per row; padding adds space
+          // between the rows and between the legend and the chart
+          labels: { boxWidth: 12, padding: 16 },
+        },
+      },
       scales: {
         y: { min: 0, max: 100, title: { display: true, text: "% full" } },
       },
