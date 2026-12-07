@@ -165,11 +165,9 @@ The front end is hosted on Cloudflare Workers as a static site, at
 - `preview_urls` is off, so Cloudflare doesn't publish separate preview
   addresses
 
-To deploy by hand from the project root:
+### Deployment
 
-```bash
-npx wrangler deploy
-```
+When you push to GitHub, Cloudflare runs wrangler and deploys automatically.
 
 If the site's address changes or a new domain is added, add it to the S3
 bucket's CORS rules too, or the page won't be able to load `history.json`.
