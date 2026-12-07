@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<html lang="en-GB">
 
     <head>
         <meta charset="utf-8">
@@ -10,20 +11,23 @@
     </head>
 
     <body>
-        <h2>Reservoirs</h2>
-        <p>Data: United Utilities, updated weekly from the <a href="https://www.unitedutilities.com/help-and-support/your-water-supply/your-reservoirs/reservoir-levels/">reservoir levels page.</a></p>    
-        <h3>United Utilities</h3>
-        <p id="week-date"></p>
-        <table>
-            <thead>
-                <th>Reservoir</th><th>This week actual stock</th>
-            </thead>
-            <tbody id="reservoir-rows"></tbody>
-        </table>
-        <div class="chart-container">
-            <canvas id="reservoir-chart"></canvas>
-        </div>
+        <main>
+            <h1>Reservoirs</h1>
+            <p>Data: United Utilities, updated weekly from the <a href="https://www.unitedutilities.com/help-and-support/your-water-supply/your-reservoirs/reservoir-levels/">reservoir levels page</a>.</p>
+            <h2>United Utilities</h2>
+            <p id="week-date"></p>
+            <table>
+                <thead>
+                    <tr><th>Reservoir</th><th>This week actual stock</th></tr>
+                </thead>
+                <tbody id="reservoir-rows"></tbody>
+            </table>
+            <div class="chart-container">
+                <canvas id="reservoir-chart" role="img" aria-label="Line chart of reservoir stock levels over time"></canvas>
+            </div>
+        </main>
         <footer>
             <p><a href="https://github.com/Fiona-1981/reservoir-project">View the code on GitHub</a></p>
         </footer>
     </body>
+</html>

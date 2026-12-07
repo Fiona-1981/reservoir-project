@@ -3,6 +3,14 @@ body {
     font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 
+h1 {
+    font-size: 1.5em;
+}
+
+h2 {
+    font-size: 1.17em;
+}
+
 /* Chart.js sizes the chart to fit its parent, so this sets the chart size */
 .chart-container {
     position: relative;
